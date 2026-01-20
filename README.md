@@ -60,16 +60,23 @@ Run 24/7 (Systemd Service): To ensure the detector runs in the background and re
 2. Paste the configuration:
 
 [Unit]
+
 Description=Sky Fence Border Monitor
+
 After=network.target
 
 [Service]
+
 ExecStart=/usr/bin/python3 /home/pi/sky_fence.py
+
 WorkingDirectory=/home/pi
+
 Restart=always
+
 User=pi
 
 [Install]
+
 WantedBy=multi-user.target
 
 3. Enable and start:
